@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ComeBack 2027: Habit Tracker</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --text: #16181c;
+      --muted: #5a606a;
+      --accent: #256347;
+      --border: #e4e0d6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101214;
+        --surface: #181b1f;
+        --text: #f2f1ed;
+        --muted: #a0a7b3;
+        --accent: #4ea87e;
+        --border: #2b3038;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+    .meta {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .badge {
+      display: inline-block;
+      margin-bottom: 16px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 1.12rem;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.96rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 1px 5px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">100% Offline &bull; Zero Ads &bull; Zero Tracking</span>
+    <h1>Privacy Policy for ComeBack 2027: Habit Tracker</h1>
+    <p class="meta">
+      App Package: <code>com.comeback.main.app</code> &bull;
+      Developer: Naveen Pothu &bull;
+      Effective Date: December 13, 2026
+    </p>
+
+    <p>
+      <strong>ComeBack 2027: Habit Tracker</strong> is designed as a completely offline, private habit tracker.
+      We do not collect, transmit, sell, rent, or share any personal information or usage data.
+    </p>
+
+    <h2>1. Data Collection &amp; Network Access</h2>
+    <ul>
+      <li><strong>No data collected or shared:</strong> The app does not collect names, email addresses, analytics, crash logs, location data, device identifiers, or Advertising IDs.</li>
+      <li><strong>No internet connection:</strong> Our app does not request the Android <code>INTERNET</code> permission and never communicates with any remote server.</li>
+      <li><strong>No ads and no payments:</strong> The app contains zero advertising SDKs, zero third-party trackers, and zero in-app purchases or subscriptions.</li>
+    </ul>
+
+    <h2>2. Local On-Device Storage &amp; Backups</h2>
+    <ul>
+      <li>All goals, streak logs, weekly off-day rules, daily tasks, personal notes, and preferences are stored exclusively in private local storage on your device.</li>
+      <li>Cloud auto-backup is disabled (<code>android:allowBackup="false"</code>) so your personal goals and notes are not automatically uploaded to cloud backup services.</li>
+      <li><strong>Manual Backup &amp; Restore:</strong> You may optionally export or restore a local JSON backup file to a folder of your choosing using Android's system file picker. Our app only accesses the specific file you select.</li>
+      <li><strong>Deleting Your Data:</strong> You can permanently erase all local app data at any time via <em>Settings &rarr; Delete all data</em>, or by uninstalling the app.</li>
+    </ul>
+
+    <h2>3. Device Permissions Used</h2>
+    <p>Our app requests only minimal permissions needed for on-device features:</p>
+    <ul>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, optional):</strong> Used solely to display local daily reminder notifications if you enable reminders.</li>
+      <li><strong>Exact Alarms (<code>SCHEDULE_EXACT_ALARM</code>, optional):</strong> Used solely to trigger your chosen daily reminder at the scheduled time; if not granted, reminders fall back to standard system scheduling.</li>
+      <li><strong>Run at Startup (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used solely to restore your local reminder schedule after your phone restarts.</li>
+      <li><strong>Biometric Authentication (<code>USE_BIOMETRIC</code>, optional):</strong> Used only when you enable App Lock. Authentication is handled entirely by the Android operating system's BiometricPrompt; Our app never accesses, reads, or stores biometric templates or device PINs.</li>
+    </ul>
+
+    <h2>4. Health &amp; Intended Audience Notice</h2>
+    <p>
+      If you create a habit related to quitting alcohol, the app may show a brief informational advisory encouraging consultation with a medical professional before making sudden changes. This notice is informational only and does not constitute medical advice, diagnosis, or treatment.
+    </p>
+    <p>
+      Our app is intended for general adult audiences (<strong>18+</strong>) and is not directed to children under 13. Because no data is collected from any user, no children's data is knowingly collected or stored by us.
+    </p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>
+      If future updates change how the app handles permissions or data, this Privacy Policy will be updated with a revised effective date prior to release.
+    </p>
+
+    <h2>6. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy or ComeBack 2027: Habit Tracker, please contact:<br />
+      <strong>Developer:</strong> Naveen Pothu<br />
+      <strong>Email:</strong> <a href="official.nextgenlabs@gmail.com">your-email@example.com</a>
+    </p>
+
+    <footer>
+      ComeBack 2027: Habit Tracker (<code>com.comeback.main.app</code>) &mdash; Private by design. Everything stays on your device.
+    </footer>
+  </main>
+</body>
+</html>
